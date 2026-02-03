@@ -1,0 +1,60 @@
+body{
+    background-color: black;
+}
+
+:root{
+    --logoWidth: 50px;
+}
+.header{
+    font-size: 72px;
+    color: darkblue;
+    text-align: center; 
+    margin-top: 20px;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: gold;
+    /* for compatibility, if miss Erika use different browser */
+    text-stroke-width: 1px;
+    text-stroke-color: gold;
+    text-shadow: 3px, 3px 3px white;
+    margin-bottom: 0px;
+}
+
+.container{
+    background-color: lightgray;
+    width: auto;
+    height: 300px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.container .logo{
+    text-decoration: none;
+}
+
+.container .logo img{
+    width: var(--logoWidth);
+    height: var(--logoWidth);
+    margin-right: 25px;
+    margin-top: 10px;
+}
+
+.container .bul{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 250px;
+}
+
+.liheader{
+    text-align: center;
+}
+
+p{
+    color: white;
+    text-align: center;
+    font-size: 23px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
